@@ -13,7 +13,7 @@ Thomas Alazard, Ayman R. Said, arXiv preprint 2026.
 Tarek M. Elgindi, Yupei Huang, Ayman R. Said. Duke Mathematical Journal, 2026.
 
 [Small scale creation of the Lagrangian flow in 2d perfect fluids](https://arxiv.org/abs/2401.06476) <br/>
-Ayman R. Said. arXiv preprint 2024.
+Ayman R. Said. Accepted, to appear in American Journal of Mathematics.
 
 [Wellposedness and singularity formation beyond the Yudovich class](https://arxiv.org/abs/2312.17610) <br/>
 Tarek. M. Elgindi, Ryan M. Muray, Ayman R. Said. Journal of the European Mathematical Society, 2026.
